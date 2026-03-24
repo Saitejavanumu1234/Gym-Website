@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FORGED — Elite Fitness Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700;1,800&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="cur" id="cur"></div>
+<div class="cur-ring" id="curRing"></div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="#home" class="nav-logo">FORGED<span class="dot">.</span></a>
+  <div class="nav-center">
+    <a href="#about" class="nl">About</a>
+    <a href="#programs" class="nl">Programs</a>
+    <a href="#trainers" class="nl">Trainers</a>
+    <a href="#pricing" class="nl">Pricing</a>
+    <a href="#contact" class="nl">Contact</a>
+  </div>
+  <a href="#contact" class="nav-btn">Start Free Trial</a>
+  <button class="burger" id="burger" aria-label="menu">
+    <span></span><span></span>
+  </button>
+</nav>
+
+<div class="mob-menu" id="mobMenu">
+  <a href="#about" class="mob-link">About</a>
+  <a href="#programs" class="mob-link">Programs</a>
+  <a href="#trainers" class="mob-link">Trainers</a>
+  <a href="#pricing" class="mob-link">Pricing</a>
+  <a href="#contact" class="mob-link">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-noise"></div>
+  <div class="hero-bg-text" aria-hidden="true">STRONG</div>
+
+  <div class="hero-left">
+    <div class="hero-tag">
+      <span class="tag-dot"></span>
+      Hyderabad's #1 Fitness Studio
+    </div>
+    <h1 class="hero-h1">
+      <span class="line-wrap"><span class="rl">BUILD</span></span>
+      <span class="line-wrap"><span class="rl d1">YOUR</span></span>
+      <span class="line-wrap green-line"><span class="rl d2">BEST</span></span>
+      <span class="line-wrap"><span class="rl d3">BODY.</span></span>
+    </h1>
+    <p class="hero-sub">Stop wishing. Start lifting. Join 3,000+ athletes who train at Forged and never look back.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn-lime">Get Started →</a>
+      <a href="#programs" class="btn-outline">See Programs</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hs"><strong>3K+</strong><span>Active Members</span></div>
+      <div class="hs-sep"></div>
+      <div class="hs"><strong>18+</strong><span>Expert Trainers</span></div>
+      <div class="hs-sep"></div>
+      <div class="hs"><strong>98%</strong><span>Success Rate</span></div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-img-wrap">
+      <div class="hero-img-bg"></div>
+      <div class="hero-img-card">
+        <div class="img-ph">
+          <div class="img-ph-inner">
+            <div class="ph-icon">💪</div>
+            <span>Elite Athlete</span>
+          </div>
+        </div>
+        <div class="float-card fc1">
+          <div class="fc-icon">🔥</div>
+          <div class="fc-text"><strong>850 kcal</strong><span>Avg burned/session</span></div>
+        </div>
+        <div class="float-card fc2">
+          <div class="fc-dot pulse-dot"></div>
+          <div class="fc-text"><strong>Live Class</strong><span>Starting in 12 min</span></div>
+        </div>
+        <div class="float-card fc3">
+          <div class="fc-stars">★★★★★</div>
+          <div class="fc-text"><strong>4.9 Rating</strong><span>1,200+ reviews</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-wheel"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span>STRENGTH</span><span class="tsep">✦</span>
+    <span>ENDURANCE</span><span class="tsep">✦</span>
+    <span>POWER</span><span class="tsep">✦</span>
+    <span>SPEED</span><span class="tsep">✦</span>
+    <span>AGILITY</span><span class="tsep">✦</span>
+    <span>DISCIPLINE</span><span class="tsep">✦</span>
+    <span>GRIT</span><span class="tsep">✦</span>
+    <span>RESULTS</span><span class="tsep">✦</span>
+    <span>STRENGTH</span><span class="tsep">✦</span>
+    <span>ENDURANCE</span><span class="tsep">✦</span>
+    <span>POWER</span><span class="tsep">✦</span>
+    <span>SPEED</span><span class="tsep">✦</span>
+    <span>AGILITY</span><span class="tsep">✦</span>
+    <span>DISCIPLINE</span><span class="tsep">✦</span>
+    <span>GRIT</span><span class="tsep">✦</span>
+    <span>RESULTS</span><span class="tsep">✦</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="section-tag">Who We Are</div>
+        <h2 class="section-h2">Not just a gym.<br/><em>A proving ground.</em></h2>
+        <p class="body-text">Forged was built for people who are serious about results. No fluff, no gimmicks — just world-class coaching, cutting-edge equipment, and a community that pushes you beyond what you thought possible.</p>
+        <p class="body-text">From first-timers to competitive athletes, every person who walks through our doors gets treated like an elite performer. Because that's what you are.</p>
+        <a href="#contact" class="btn-lime mt-btn">Book a Free Tour →</a>
+      </div>
+      <div class="about-right">
+        <div class="about-img-grid">
+          <div class="aig-main">
+            <div class="aig-ph big-ph"><span>🏋️</span><p>The Main Floor</p></div>
+          </div>
+          <div class="aig-side">
+            <div class="aig-ph sm-ph"><span>🥊</span><p>Combat Zone</p></div>
+            <div class="aig-ph sm-ph lime-ph"><span>🧘</span><p>Zen Studio</p></div>
+          </div>
+        </div>
+        <div class="about-badge"><strong>12</strong><span>Years of Excellence</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="programs" id="programs">
+  <div class="wrap">
+    <div class="prog-header">
+      <div>
+        <div class="section-tag">Training Programs</div>
+        <h2 class="section-h2">Pick your <em>weapon.</em></h2>
+      </div>
+      <a href="#contact" class="btn-outline-sm">View All →</a>
+    </div>
+    <div class="prog-grid">
+      <div class="prog-card pc-dark">
+        <div class="pc-num">01</div>
+        <div class="pc-icon">🏋️</div>
+        <h3>Powerlifting</h3>
+        <p>Build raw, functional strength with Olympic lifting and powerlifting programs led by certified coaches.</p>
+        <div class="pc-tags"><span>Squat</span><span>Bench</span><span>Deadlift</span></div>
+        <a href="#contact" class="pc-link">Explore →</a>
+      </div>
+      <div class="prog-card pc-lime">
+        <div class="pc-num">02</div>
+        <div class="pc-icon">⚡</div>
+        <h3>HIIT & Cardio</h3>
+        <p>High-intensity interval training designed to torch calories, build endurance, and transform your body fast.</p>
+        <div class="pc-tags dark-tags"><span>Intervals</span><span>Circuit</span><span>Burn</span></div>
+        <a href="#contact" class="pc-link dark-link">Explore →</a>
+      </div>
+      <div class="prog-card pc-dark">
+        <div class="pc-num">03</div>
+        <div class="pc-icon">🥊</div>
+        <h3>Combat Fitness</h3>
+        <p>MMA-inspired conditioning that builds explosive power, coordination, and mental toughness.</p>
+        <div class="pc-tags"><span>Boxing</span><span>MMA</span><span>Kickbox</span></div>
+        <a href="#contact" class="pc-link">Explore →</a>
+      </div>
+      <div class="prog-card pc-outline">
+        <div class="pc-num">04</div>
+        <div class="pc-icon">🧘</div>
+        <h3>Mobility & Recovery</h3>
+        <p>Stretch, restore, and move better. Essential for every serious athlete who wants to stay injury-free.</p>
+        <div class="pc-tags outline-tags"><span>Yoga</span><span>Stretch</span><span>Foam Roll</span></div>
+        <a href="#contact" class="pc-link outline-link">Explore →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section class="numbers">
+  <div class="wrap">
+    <div class="numbers-grid">
+      <div class="num-item"><strong class="num-val" data-target="3000">0</strong><span class="nplus">+</span><p>Active Members</p></div>
+      <div class="num-item"><strong class="num-val" data-target="18">0</strong><span class="nplus"></span><p>Expert Trainers</p></div>
+      <div class="num-item"><strong class="num-val" data-target="25">0</strong><span class="nplus">k+</span><p>Sessions Monthly</p></div>
+      <div class="num-item"><strong class="num-val" data-target="98">0</strong><span class="nplus">%</span><p>Member Satisfaction</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINERS -->
+<section class="trainers" id="trainers">
+  <div class="wrap">
+    <div class="section-tag">The Coaches</div>
+    <h2 class="section-h2">Train with <em>the best.</em></h2>
+    <div class="trainers-grid">
+      <div class="tr-card">
+        <div class="tr-img"><div class="tr-ph">MK</div><div class="tr-badge">Strength</div></div>
+        <div class="tr-info">
+          <h3>Marcus King</h3><span>Head Strength Coach</span>
+          <p>World-record powerlifter. 15 years building champions from the ground up.</p>
+          <div class="tr-stats">
+            <div><strong>200+</strong><small>Athletes</small></div>
+            <div><strong>8x</strong><small>Champion</small></div>
+            <div><strong>★ 5.0</strong><small>Rating</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-card tr-featured">
+        <div class="tr-img"><div class="tr-ph lime-ph-tr">SA</div><div class="tr-badge lime-badge">Performance</div></div>
+        <div class="tr-info">
+          <h3>Sofia Aurelius</h3><span>Performance Director</span>
+          <p>Olympic athlete & sports scientist. Transforms potential into podium finishes.</p>
+          <div class="tr-stats">
+            <div><strong>500+</strong><small>Clients</small></div>
+            <div><strong>3x</strong><small>Olympic</small></div>
+            <div><strong>★ 5.0</strong><small>Rating</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="tr-card">
+        <div class="tr-img"><div class="tr-ph">RV</div><div class="tr-badge">Combat</div></div>
+        <div class="tr-info">
+          <h3>Raj Vikram</h3><span>Combat Conditioning</span>
+          <p>Pro MMA fighter. Brings the warrior mentality to every single session.</p>
+          <div class="tr-stats">
+            <div><strong>150+</strong><small>Warriors</small></div>
+            <div><strong>5x</strong><small>Pro Fighter</small></div>
+            <div><strong>★ 4.9</strong><small>Rating</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="pricing-header">
+      <div class="section-tag">Membership</div>
+      <h2 class="section-h2">Simple, honest <em>pricing.</em></h2>
+      <p class="body-text">No hidden fees. No lock-in contracts. Just results.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="pc-tier">Starter</div>
+        <div class="pc-price"><span class="pc-curr">₹</span><span class="pc-amt">2,999</span><span class="pc-per">/mo</span></div>
+        <ul class="pc-list">
+          <li><span class="li-check">✓</span> Full Gym Access</li>
+          <li><span class="li-check">✓</span> 10 Group Classes/mo</li>
+          <li><span class="li-check">✓</span> Locker & Towel Service</li>
+          <li><span class="li-check">✓</span> App & Progress Tracking</li>
+          <li class="li-off"><span class="li-x">✗</span> Personal Training</li>
+          <li class="li-off"><span class="li-x">✗</span> Nutrition Coaching</li>
+        </ul>
+        <a href="#contact" class="price-btn">Get Started</a>
+      </div>
+      <div class="price-card price-featured">
+        <div class="pc-pop">Most Popular</div>
+        <div class="pc-tier">Pro</div>
+        <div class="pc-price"><span class="pc-curr">₹</span><span class="pc-amt">5,999</span><span class="pc-per">/mo</span></div>
+        <ul class="pc-list">
+          <li><span class="li-check dk">✓</span> Everything in Starter</li>
+          <li><span class="li-check dk">✓</span> Unlimited Group Classes</li>
+          <li><span class="li-check dk">✓</span> 4 PT Sessions/mo</li>
+          <li><span class="li-check dk">✓</span> Nutrition Consultation</li>
+          <li><span class="li-check dk">✓</span> Priority Booking</li>
+          <li class="li-off-dk"><span>✗</span> Private Suite</li>
+        </ul>
+        <a href="#contact" class="price-btn-dark">Get Started</a>
+      </div>
+      <div class="price-card">
+        <div class="pc-tier">Elite</div>
+        <div class="pc-price"><span class="pc-curr">₹</span><span class="pc-amt">9,999</span><span class="pc-per">/mo</span></div>
+        <ul class="pc-list">
+          <li><span class="li-check">✓</span> Everything in Pro</li>
+          <li><span class="li-check">✓</span> Unlimited PT Sessions</li>
+          <li><span class="li-check">✓</span> Private Suite Access</li>
+          <li><span class="li-check">✓</span> Custom Meal Planning</li>
+          <li><span class="li-check">✓</span> Spa & Recovery</li>
+          <li><span class="li-check">✓</span> 24/7 Coach Access</li>
+        </ul>
+        <a href="#contact" class="price-btn">Get Started</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi">
+  <div class="wrap">
+    <div class="section-tag">Member Stories</div>
+    <h2 class="section-h2">Real people. <em>Real results.</em></h2>
+    <div class="testi-grid">
+      <div class="testi-card tc-big">
+        <div class="tq">"</div>
+        <p>I lost 22kg in 6 months and gained a whole new identity. Forged didn't just change how I look — it changed how I carry myself everywhere I go.</p>
+        <div class="testi-foot">
+          <div class="tav">AK</div>
+          <div><strong>Arjun Kapoor</strong><span>Lost 22kg · Pro Member</span></div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="tq">"</div>
+        <p>Sofia rebuilt my entire movement pattern. No more back pain, PRs every month. Worth every rupee.</p>
+        <div class="testi-foot">
+          <div class="tav lime-av">PM</div>
+          <div><strong>Priya Mehta</strong><span>Pro Member · 2 Years</span></div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="tq">"</div>
+        <p>Best facility in Hyderabad, no competition. The vibe, the coaches, the results — elite through and through.</p>
+        <div class="testi-foot">
+          <div class="tav">RS</div>
+          <div><strong>Rohan Singh</strong><span>Starter Member</span></div>
+          <div class="t-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-left">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-h2">Ready to start?<br/><em>Let's talk.</em></h2>
+        <p class="body-text">Fill out the form and we'll reach back within a few hours to schedule your free tour and trial session.</p>
+        <div class="ci-list">
+          <div class="ci"><div class="ci-icon">📍</div><div><strong>Find Us</strong><p>Road No. 12, Banjara Hills, Hyderabad 500034</p></div></div>
+          <div class="ci"><div class="ci-icon">📞</div><div><strong>Call Us</strong><p>+91 98765 43210</p></div></div>
+          <div class="ci"><div class="ci-icon">⏰</div><div><strong>Hours</strong><p>Mon–Sat: 5AM–11PM · Sun: 6AM–8PM</p></div></div>
+        </div>
+      </div>
+      <div class="contact-right">
+        <form class="cform" id="cform">
+          <div class="cf-row">
+            <div class="cf-group"><label>Name *</label><input type="text" name="name" placeholder="Your full name" required/></div>
+            <div class="cf-group"><label>Email *</label><input type="email" name="email" placeholder="your@email.com" required/></div>
+          </div>
+          <div class="cf-row">
+            <div class="cf-group"><label>Phone</label><input type="tel" name="phone" placeholder="+91 00000 00000"/></div>
+            <div class="cf-group">
+              <label>Interested In</label>
+              <select name="membership">
+                <option value="">Select plan</option>
+                <option value="starter">Starter – ₹2,999/mo</option>
+                <option value="pro">Pro – ₹5,999/mo</option>
+                <option value="elite">Elite – ₹9,999/mo</option>
+              </select>
+            </div>
+          </div>
+          <div class="cf-group"><label>Your Goals</label><textarea name="message" rows="4" placeholder="Tell us what you want to achieve..."></textarea></div>
+          <button type="submit" class="btn-lime cf-submit">Send Message →</button>
+          <div class="cf-success" id="cfSuccess">✓ Message sent! We'll be in touch within a few hours.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">FORGED<span class="dot">.</span></div>
+        <p>Built for the serious.<br/>Open to all.</p>
+        <div class="footer-soc">
+          <a href="#" class="soc-btn">IG</a>
+          <a href="#" class="soc-btn">FB</a>
+          <a href="#" class="soc-btn">YT</a>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div class="fcol"><h4>Programs</h4><a href="#">Powerlifting</a><a href="#">HIIT & Cardio</a><a href="#">Combat Fitness</a><a href="#">Mobility</a></div>
+        <div class="fcol"><h4>Studio</h4><a href="#">About</a><a href="#">Trainers</a><a href="#">Membership</a><a href="#">Contact</a></div>
+        <div class="fcol"><h4>Legal</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Refund Policy</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Forged Elite Fitness Studio, Hyderabad.</p>
+      <p class="footer-right">Built for those who refuse to be average.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
